@@ -5,15 +5,16 @@
     <link>https://github.com/leviholliday/CedarLogic-Releases</link>
     <description>CedarLogic Native updates (beta testers)</description>
     <language>en</language>
-    <!-- item macos 1817 -->
+    <!-- item macos 1819 -->
     <item>
-      <title>CedarLogic 4.1.1 (build 1817) beta</title>
-      <pubDate>Sun, 22 Nov 2026 03:37:49 -0000</pubDate>
-      <sparkle:version>1817</sparkle:version>
-      <sparkle:shortVersionString>4.1.1 (build 1817) beta</sparkle:shortVersionString>
+      <title>CedarLogic 4.1.1 (build 1819) beta</title>
+      <pubDate>Tue, 01 Dec 2026 07:13:46 -0000</pubDate>
+      <sparkle:version>1819</sparkle:version>
+      <sparkle:shortVersionString>4.1.1 (build 1819) beta</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>CedarLogic 4.1.1 beta 1</h3>
-<p>This beta makes Tidy Up and Straighten draw neater circuits.</p>
+      <description><![CDATA[<h3>CedarLogic 4.1.1</h3>
+<p>An update for <b>Mac, Windows and Linux</b> that makes Tidy Up and Straighten draw neater circuits, and fixes two wire bugs. If you already have CedarLogic, it will offer this update by itself (or use Check for Updates).</p>
+<h3>Better</h3>
 <p><b>Tidy Up, keep rough layout</b></p>
 <ul>
 <li>Wires no longer loop round displays, keypads and blocks.</li>
@@ -31,12 +32,41 @@
 <li>Fewer staircases and doubled-back branches.</li>
 <li>A wire through a busy group goes straight through it instead of round the outside.</li>
 </ul>
-<p>If a circuit comes out worse than before, please send it with Help &gt; Send Feedback.</p>]]></description>
+<h3>Fixed</h3>
+<ul>
+<li><b>A wire no longer falls into two pieces</b> when you drag a bend of it onto the line of the wire on either side.</li>
+<li><b>Undo after Tidy Up puts every wire back on its pins.</b> Connect Nearby, Disconnect or picking parts up while Tidy Up&#x27;s preview was still showing could leave a wire off its pin after two Undos.</li>
+</ul>
+<p>If a circuit comes out worse than before, please send it with Help › Send Feedback.</p>
+<h3>Install</h3>
+<p><b>Mac</b> (macOS 14 Sonoma or newer, Apple silicon)</p>
+<p><code>`</code></p>
+<p>brew install --cask leviholliday/tap/cedarlogic</p>
+<p><code>`</code></p>
+<p>Or download <code>CedarLogic-4.1.1-Mac.dmg</code> below and drag CedarLogic to Applications. The first time you open it, macOS may say it can&#x27;t check the app: open System Settings › Privacy &amp; Security, scroll down and click <b>Open Anyway</b>. You only do this once.</p>
+<p><b>Windows</b> (Windows 10 or 11, 64-bit)</p>
+<p><code>`</code></p>
+<p>irm https://cedarlogic.netlify.app/install.ps1 | iex</p>
+<p><code>`</code></p>
+<p>Or with Scoop:</p>
+<p><code>`</code></p>
+<p>scoop bucket add cedarlogic https://github.com/leviholliday/scoop-cedarlogic</p>
+<p>scoop install cedarlogic/cedarlogic</p>
+<p><code>`</code></p>
+<p>Or download the installer below: <code>CedarLogic-4.1.1-Windows-Setup-x64.exe</code> for most PCs, <code>-ARM64.exe</code> for Windows on ARM. If Windows says &quot;Windows protected your PC&quot;, click <b>More info</b>, then <b>Run anyway</b>. The <code>.zip</code> files run without installing. No administrator is needed.</p>
+<p><b>Linux</b> (Ubuntu 22.04, Debian 12, Raspberry Pi OS Bookworm 64-bit on a Pi 4 or 5, Fedora 36, or newer)</p>
+<p><code>`</code></p>
+<p>curl -fsSL https://cedarlogic.netlify.app/install.sh | sh</p>
+<p><code>`</code></p>
+<p>On Ubuntu, Debian, Mint, Zorin and Raspberry Pi OS it installs the .deb with apt; on Fedora and the rest it puts the AppImage in your home folder. Or download <code>cedarlogic_4.1.1_amd64.deb</code> (PCs) or <code>cedarlogic_4.1.1_arm64.deb</code> (Raspberry Pi), or an AppImage (<code>x86_64</code> or <code>aarch64</code>) below.</p>
+<p>Every installer checks CedarLogic&#x27;s signature before it installs anything. <code>SHA256SUMS</code> and its <code>.sig</code> below list every file.</p>
+<h3>Questions, bugs, ideas</h3>
+<p>Use <b>Help › Send Feedback</b> in the app, or write to <b>cedarlogic@proton.me</b>. More at [cedarlogic.netlify.app](https://cedarlogic.netlify.app). Earlier releases and their notes are on the [releases page](https://github.com/leviholliday/CedarLogic-Releases/releases).</p>]]></description>
       <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v4.1.1/CedarLogic-Native-4.1.1-mac.zip"
-        length="14907090"
+        length="14907086"
         type="application/octet-stream"
         sparkle:os="macos"
-        sparkle:edSignature="D0YMoj6r1KmhXUgRJLsc5812G+8EXkN+y2TEwUJ8LfwN7jLAjoNrBv2R30EkHosFaA2V5KueQ0XKb6cOvzmNDA=="/>
+        sparkle:edSignature="NbkTq3Uypon25lTXMkAVWSAQY+eyrACrz0eYuueoEd1HqVLWUt5I4FINPFSpjAKHmMBlwbWysRwRumSV5DmqCw=="/>
     </item>
     <!-- item macos 1801 -->
     <item>
