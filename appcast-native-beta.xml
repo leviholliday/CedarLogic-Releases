@@ -5,6 +5,28 @@
     <link>https://github.com/leviholliday/CedarLogic-Releases</link>
     <description>CedarLogic Native updates (beta testers)</description>
     <language>en</language>
+    <!-- item macos 1840 -->
+    <item>
+      <title>CedarLogic 4.1.2 (build 1840) beta</title>
+      <pubDate>Mon, 21 Dec 2026 05:11:03 -0000</pubDate>
+      <sparkle:version>1840</sparkle:version>
+      <sparkle:shortVersionString>4.1.2 (build 1840) beta</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>CedarLogic for Mac 4.1.2 (beta)</h3>
+<p>A test version for beta testers.</p>
+<h3>New</h3>
+<ul>
+<li><b>Pick your own wire colours.</b> Settings › Appearance › Wire colours has a colour for each signal: High (1), Low (0), Floating (Z), Unknown (X) and Conflict (!). They colour wires, switches, lights and displays.</li>
+<li><b>Colour-Blind Friendly</b> sets five colours that stay easy to tell apart with any kind of colour blindness. <b>Reset to Defaults</b> puts the usual colours back.</li>
+<li><b>The colours are yours alone.</b> They&#x27;re never saved into a circuit, so a classmate or teacher who opens your file sees their own colours.</li>
+<li><b>Export as Image</b> uses your colours when you pick Match Window. Light, Black &amp; White and printing keep the usual colours.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v4.1.2/CedarLogic-Native-4.1.2-mac.zip"
+        length="12427749"
+        type="application/octet-stream"
+        sparkle:os="macos"
+        sparkle:edSignature="SxkSBoqtQnRd25cc3X2ILTiKCvTwOtx7e0lipXuH1rFRBtI93xPDTt/U0Jx8xHOSN3jzMcq2iCzqxr8lqOpBAg=="/>
+    </item>
     <!-- item macos 1819 -->
     <item>
       <title>CedarLogic 4.1.1 (build 1819)</title>
@@ -285,28 +307,6 @@
         type="application/octet-stream"
         sparkle:os="macos"
         sparkle:edSignature="4Eou9JUhYJV8DxfmUsYPdHatcANScUH6XxJdolMGABws3Ex1JasRHTuM6ke+zq08gwiWI2csBBxn7TWiCN5MBA=="/>
-    </item>
-    <!-- item macos 887 -->
-    <item>
-      <title>CedarLogic 0.3.16 (build 887) beta</title>
-      <pubDate>Thu, 08 Oct 2026 22:20:01 -0000</pubDate>
-      <sparkle:version>887</sparkle:version>
-      <sparkle:shortVersionString>0.3.16 (build 887) beta</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>CedarLogic for Mac 0.3.16 (beta)</h3>
-<p>Update from inside the app (Help › Check for Updates). This beta has no disk image download.</p>
-<h3>What&#x27;s new</h3>
-<ul>
-<li><b>Page links.</b> Choose which pages&#x27; TO/FROM links connect: Connect All / Disconnect All Pages in the File menu, right-click a page tab › Connect to… to group pages, and coloured dots on tabs that share links. Settings › Canvas › New pages sets the default.</li>
-<li><b>Straighten and Tidy Up fixes.</b> They no longer drop a connection on save, never leave a wire short of its pin, draw a split as one connected wire with a dot, and cross wires a little less. Big pages straighten about twice as fast.</li>
-<li><b>Export Image, refreshed.</b> Preview first, with Copy Image, Save and Share. &quot;Match Window&quot; exports exactly what you see, dark mode included. Copied pictures now paste at the right size.</li>
-<li><b>Class pass.</b> Students can make a printable pass that brings them back to the class on any device; teachers can see and cancel passes.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v0.3.16/CedarLogic-Native-0.3.16-mac.zip"
-        length="13838550"
-        type="application/octet-stream"
-        sparkle:os="macos"
-        sparkle:edSignature="O+6dmjr8A3Msup4gKwhytVRCENM2ETJg99+WuQgRb3KK00p5NtcAPT4Y3pqm8VMAjFDS6U9uN+mj/O08j3FNBw=="/>
     </item>
   </channel>
 </rss>
