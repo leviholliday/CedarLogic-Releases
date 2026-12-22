@@ -5,6 +5,27 @@
     <link>https://github.com/leviholliday/CedarLogic-Releases</link>
     <description>CedarLogic Native updates (beta testers)</description>
     <language>en</language>
+    <!-- item macos 1847 -->
+    <item>
+      <title>CedarLogic 4.1.3 (build 1847) beta</title>
+      <pubDate>Tue, 22 Dec 2026 01:52:48 -0000</pubDate>
+      <sparkle:version>1847</sparkle:version>
+      <sparkle:shortVersionString>4.1.3 (build 1847) beta</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>CedarLogic for Mac 4.1.3 (beta)</h3>
+<p>A test version for beta testers.</p>
+<h3>Better</h3>
+<ul>
+<li><b>Wire colours now belong to a theme.</b> Light mode and dark mode each keep their own set, and pictures you export use the matching one (Simulation View uses dark mode&#x27;s).</li>
+<li><b>Colour-Blind Friendly</b> is now Okabe and Ito&#x27;s published palette (Color Universal Design).</li>
+<li><b>Copy Image</b> no longer gives hairline wires and outlines when you paste the picture. Saved pictures at 2x and up get the same thicker lines.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v4.1.3/CedarLogic-Native-4.1.3-mac.zip"
+        length="12433029"
+        type="application/octet-stream"
+        sparkle:os="macos"
+        sparkle:edSignature="2db1rC06mqq7JRg1/G5Qc233R4lEu48jg3cwsnksZ/gKb1xXPSgPTzlrNUpHQjBXROtWpqsGv4wE1c2TksspAg=="/>
+    </item>
     <!-- item macos 1840 -->
     <item>
       <title>CedarLogic 4.1.2 (build 1840) beta</title>
@@ -283,30 +304,6 @@
         type="application/octet-stream"
         sparkle:os="macos"
         sparkle:edSignature="rGD5zdUI6wrGwVHSU9K3/G3P1s7vcObMcGKj6RV/topv0M3CQbD6SzAn+GLI/nB0ClDvEZBqwhDadpvUFCogBg=="/>
-    </item>
-    <!-- item macos 897 -->
-    <item>
-      <title>CedarLogic 0.3.17 (build 897) beta</title>
-      <pubDate>Fri, 09 Oct 2026 06:10:43 -0000</pubDate>
-      <sparkle:version>897</sparkle:version>
-      <sparkle:shortVersionString>0.3.17 (build 897) beta</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>CedarLogic for Mac 0.3.17 (beta)</h3>
-<h3>Download</h3>
-<p><b><code>CedarLogic-0.3.17-Mac.dmg</code></b> below, or update from inside the app (Help › Check for Updates). macOS 14 Sonoma or later, Apple silicon. The first time you open a downloaded copy, macOS may ask you to confirm: open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.</p>
-<h3>What&#x27;s new</h3>
-<ul>
-<li><b>More examples, with the inside shown.</b> File › New from Template has new two-page examples: page 1 uses the part, page 2 builds it from gates (D, J-K and T flip-flops, 4-bit register, 3-bit counter, 4-bit adder, 2-to-4 decoder, 4-to-1 mux), plus a comparator, parity generator, edge detector and SR latch with enable.</li>
-<li><b>Click the clock to step it.</b> With &quot;Only on Step Clock&quot; on, clicking the clock part steps it. Settings › Toolbar › Step Clock shows or hides its toolbar button.</li>
-<li><b>Export Image follows your theme.</b> &quot;Match Window&quot; uses your current colours, grid and accent.</li>
-<li><b>Sync:</b> remove old devices from Settings › Sync › Devices, and your name now syncs across devices.</li>
-<li><b>Classroom:</b> share or post circuits from your own library (⌘O), and schedule class examples to release at a date and time.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v0.3.17/CedarLogic-Native-0.3.17-mac.zip"
-        length="13981835"
-        type="application/octet-stream"
-        sparkle:os="macos"
-        sparkle:edSignature="4Eou9JUhYJV8DxfmUsYPdHatcANScUH6XxJdolMGABws3Ex1JasRHTuM6ke+zq08gwiWI2csBBxn7TWiCN5MBA=="/>
     </item>
   </channel>
 </rss>
