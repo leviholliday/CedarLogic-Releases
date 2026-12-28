@@ -5,6 +5,28 @@
     <link>https://github.com/leviholliday/CedarLogic-Releases</link>
     <description>CedarLogic Native updates (beta testers)</description>
     <language>en</language>
+    <!-- item macos 1874 -->
+    <item>
+      <title>CedarLogic 4.1.5 (build 1874) beta</title>
+      <pubDate>Mon, 28 Dec 2026 04:58:50 -0000</pubDate>
+      <sparkle:version>1874</sparkle:version>
+      <sparkle:shortVersionString>4.1.5 (build 1874) beta</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>CedarLogic for Mac 4.1.5 (beta)</h3>
+<p>A test version for beta testers.</p>
+<h3>New</h3>
+<ul>
+<li><b>Sort the side panel&#x27;s gates</b> by name or by number of inputs, in <b>View › Side Panel</b>.</li>
+<li><b>Reorder the categories:</b> move the one you&#x27;re looking at up or down the list. <b>Reset Category Order</b> puts them back, and Shift+1 to Shift+0 follow your order.</li>
+<li><b>Put the side panel on the right</b> of the window if you like it there.</li>
+<li><b>Right-click the side panel</b> for the same choices; Settings › Appearance has them too. They&#x27;re yours alone and never saved in a circuit.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v4.1.5/CedarLogic-Native-4.1.5-mac.zip"
+        length="12541915"
+        type="application/octet-stream"
+        sparkle:os="macos"
+        sparkle:edSignature="WfzFirdZ1v0D7xLsXsxBW7Xmyx3bzOawnsVOBkj8ZS+50j0aTzlCKJLqwY2ZAZpfSNEXS7iCAJANbtoxpqPCDg=="/>
+    </item>
     <!-- item macos 1869 -->
     <item>
       <title>CedarLogic 4.1.4 (build 1869) beta</title>
@@ -279,31 +301,6 @@
         type="application/octet-stream"
         sparkle:os="macos"
         sparkle:edSignature="X8mhZnuJV4phTCrJDrMR6N+zVkuY0uwBBosML05kHCliRm6T2Xr5iPmpChF/hlHcGUXdnJc/x6NDCDB2EC9mAQ=="/>
-    </item>
-    <!-- item macos 1732 -->
-    <!-- item macos 1702 -->
-    <!-- item macos 965 -->
-    <item>
-      <title>CedarLogic 0.3.19 (build 965) beta</title>
-      <pubDate>Tue, 27 Oct 2026 02:18:18 -0000</pubDate>
-      <sparkle:version>965</sparkle:version>
-      <sparkle:shortVersionString>0.3.19 (build 965) beta</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>CedarLogic for Mac 0.3.19 (beta)</h3>
-<h3>Download</h3>
-<p><b><code>CedarLogic-0.3.19-Mac.dmg</code></b> below, or update from inside the app (Help › Check for Updates). macOS 14 Sonoma or later, Apple silicon. The first time you open a downloaded copy, macOS may ask you to confirm: open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.</p>
-<h3>What&#x27;s new</h3>
-<p>More fixes for bugs that show up in a long session:</p>
-<ul>
-<li><b>Undo takes back one thing at a time, however long you&#x27;ve worked.</b> After about a quarter of an hour of editing (once the 500-step history is full), one ⌘Z could take back two changes, and pressing Escape on a paste could also remove the part placed just before it.</li>
-<li><b>Escape means no.</b> A paste, ⌘D copy or new part you put away with Escape no longer comes back when you press Redo.</li>
-<li><b>Drawing and pasting.</b> Putting a copy or a new part on the pointer while drawing now switches back to editing, so it can be placed, instead of getting stuck.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/leviholliday/CedarLogic-Releases/releases/download/v0.3.19/CedarLogic-Native-0.3.19-mac.zip"
-        length="14093171"
-        type="application/octet-stream"
-        sparkle:os="macos"
-        sparkle:edSignature="4SzycwRVTpnUxqon1pi3B+yrcJszQckS3DJ+L4+pJY6CUmXFWuPmbIIq02sM7Y92qSLlaLQY6Sb88y43Kt7zAw=="/>
     </item>
   </channel>
 </rss>
